@@ -12,7 +12,8 @@ st.title("📊 宏观经济与市场走势监测仪")
 st.sidebar.header("控制面板")
 
 # 你的 API Key
-api_key = '280fe9f178f6a0ef080f98f9109b86ae'
+# 这样程序运行到这里时，会自动去网页后台的 "Secrets" 找对应的 Key
+api_key = st.secrets["FRED_API_KEY"]
 fred = Fred(api_key=api_key)
 
 # 时间选择器
